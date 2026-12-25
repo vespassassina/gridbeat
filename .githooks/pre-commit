@@ -1,0 +1,5 @@
+#!/bin/bash
+set -o pipefail
+tests/run_tests.sh core 2>&1 | tail -n 40 && exit 0
+echo "Tests are red. Commit blocked."
+exit 1

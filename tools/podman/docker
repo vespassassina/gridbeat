@@ -1,0 +1,6 @@
+#!/bin/sh
+# band/base only calls "docker". band/build.sh puts this on PATH when there is none.
+# The pinned image starts its own shell as a user who cannot write our files: neither, please.
+# Root in there is only you out here (podman runs without root).
+if [ "$1" = run ]; then shift; exec podman run --entrypoint "" --user 0 "$@"; fi
+exec podman "$@"

@@ -1,0 +1,6 @@
+build/
+app/build/
+.venv/
+.toolchain/
+*.fwsc
+.DS_Store

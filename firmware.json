@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gridbeat",
+  "name": "Gridbeat",
+  "author": "vespassassina",
+  "license": "MIT",
+  "tagline": "Drums, bass and drones, each a picture you play",
+  "description": "Instruments you play as full-screen pictures, with our own drum machine, bass and drone, and ready-made bases to play over. With a loop recorder, a step sequencer, an arpeggiator and a metronome.",
+  "tags": ["synth", "drum-machine", "groovebox", "sequencer"],
+  "install": "https://github.com/vespassassina/gridbeat#install",
+  "source": "https://github.com/vespassassina/gridbeat",
+  "screenshot": "docs/img/screen.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "usb-midi-host", "second-core", "screen-reader"]
+  },
+  "credits": "Gridbeat is h1 0.4.0 by Jake Handy with other instruments. Both stand on fm1-base by Charles Vestal and felucca-bsp, which come from Felucca by Leo Kuroshita, Hügelton Instruments."
+}
