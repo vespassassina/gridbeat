@@ -3,5 +3,6 @@
   "author": "vespassassina",
   "kinds": ["synth", "groove", "drums"],
   "image": "docs/img/screen.png",
-  "color": "#36D6F0"
+  "color": "#36D6F0",
+  "verify": "hub-771c37c0"
 }
